@@ -5,7 +5,7 @@ const repos = [
     {name: 'future_plans', title: 'Amazfit Watchface Future Plans'},
     {name: 'ir-blaster', title: 'IR Blaster'},
     {name: 'esp32-smart-display', title: 'Smart Display'},
-    {name: 'esp32_media_player', title: 'HA Media Player'},
+    {name: 'esp32-smart-speaker', title: 'SmartSpeaker'},
     {name: 'proxmoxbot', title: 'Telegram Proxmox Bot'},
     {name: 'matrix_simple', title: 'Amazfit Watchface in Matrix style'},
     {name: 'smartrack', title: 'SmartRack - Smart Home PC Rack'},
